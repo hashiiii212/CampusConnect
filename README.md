@@ -1,56 +1,152 @@
-# CampusConnect (Flutter)
+# 🎓 CampusConnect
 
-Flutter implementation of the **CampusConnect** mobile UI prototype
-(`CampusConnect_Full_UI_360x800.html`): *Your Campus. Your Community. One App.*
+### Your Campus. Your Community. One App.
 
-## Screens
+CampusConnect is a Flutter-based mobile application designed to bring students closer to their university community. It provides a centralized platform where students can access campus announcements, explore upcoming events, and manage their student profiles through a simple and user-friendly interface.
 
-| # | Screen | File |
-|---|--------|------|
-| 1 | Login (validated email/password form, show/hide password) | `lib/screens/login_screen.dart` |
-| 2 | Home dashboard (latest announcement, upcoming event, quick access, tip) | `lib/screens/home_screen.dart` |
-| 3 | Events (All / Academic / Sports / Cultural filter chips) | `lib/screens/events_screen.dart` |
-| 4 | Announcements feed | `lib/screens/announcements_screen.dart` |
-| 5 | Profile (student details, menu, sign out) | `lib/screens/profile_screen.dart` |
+## ✨ Features
 
-`lib/screens/main_shell.dart` hosts the 4 tabs behind the shared bottom nav
-(tab state is preserved with `IndexedStack`).
+- **Login Screen:** Student login interface with email and password validation.
+- **Home Dashboard:** Latest announcements, upcoming events, and quick-access options.
+- **Events:** Browse campus events and filter by Academic, Sports, and Cultural categories.
+- **Announcements:** Stay updated with important university announcements.
+- **Student Profile:** View student information and profile options.
+- **Bottom Navigation:** Easily switch between application sections.
+- **Modern UI:** Clean interface with reusable widgets and consistent styling.
 
-## Run it
+## 🛠️ Technologies Used
 
-This archive contains the Dart source only. Generate the platform folders once:
+| Technology      | Purpose                                |
+| --------------- | -------------------------------------- |
+| Flutter         | Cross-platform application development |
+| Dart            | Programming language                   |
+| Material Design | UI components                          |
+| Google Fonts    | Typography                             |
+| IndexedStack    | Preserving navigation state            |
+| Mock Data       | Demonstration content                  |
 
-```bash
-cd campus_connect
-flutter create . --project-name campus_connect --org com.campusconnect
+## 📱 Application Screens
+
+- Login Screen
+- Home Dashboard
+- Events Screen
+- Announcements Screen
+- Student Profile
+
+## 📂 Project Structure
+
+```text
+CampusConnect/
+│
+├── lib/
+│   ├── main.dart
+│   ├── theme/
+│   ├── models/
+│   ├── data/
+│   ├── services/
+│   ├── widgets/
+│   ├── screens/
+│   └── utils/
+│
+├── android/
+├── ios/
+├── web/
+├── windows/
+├── test/
+│
+├── pubspec.yaml
+└── README.md
+```
+
+## 🚀 How to Run the Project
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Flutter SDK
+- Dart SDK
+- Google Chrome
+- VS Code or Android Studio
+
+### Steps to Run on Windows
+
+**1. Open the project terminal**
+
+Open PowerShell or the VS Code terminal.
+
+**2. Navigate to the project directory**
+
+```powershell
+cd "D:\5TH sem\M_A_D LAB\project\campus_connect"
+```
+
+**3. Install project dependencies**
+
+```powershell
 flutter pub get
+```
+
+**4. Run the application in Google Chrome**
+
+```powershell
+flutter run -d chrome
+```
+
+The CampusConnect application will launch in Google Chrome.
+
+### Alternative: Run on Android
+
+To check available devices:
+
+```powershell
+flutter devices
+```
+
+To run the application:
+
+```powershell
 flutter run
 ```
 
-`flutter create .` keeps the existing `lib/`, `pubspec.yaml` and `test/`.
+### Troubleshooting
 
-Run tests: `flutter test`
+If you encounter any issues, check your Flutter installation:
 
-## Structure
-
-```
-lib/
-  main.dart
-  theme/       colors + text styles from the prototype's CSS variables
-  models/      CampusEvent, Announcement, Student
-  data/        mock_data.dart (static demo data)
-  services/    auth_service.dart (stub - swap in Firebase Auth)
-  widgets/     AppCard, PrimaryBanner, EventCard, AppBottomNav, ...
-  screens/     the five screens + MainShell
-  utils/       showToast() -> SnackBar
+```powershell
+flutter doctor
 ```
 
-## Next steps (from the prototype notes)
+Make sure Flutter and Chrome are properly installed and configured.
 
-- **Authentication:** add `firebase_auth`, run `flutterfire configure`, and
-  implement `AuthService.signIn/signOut`.
-- **Data:** replace `MockData` with Firestore/REST repositories.
-- Placeholder features (Courses, Community, Search, Settings) currently show a
-  "coming soon" toast, as in the prototype.
-- Fonts: Inter is loaded via the `google_fonts` package (needs network on first
-  run, or bundle the font files under `assets/`).
+## 🔮 Future Improvements
+
+The following features are planned for future development:
+
+- Firebase Authentication for real student login.
+- Cloud Firestore for storing student information and announcements.
+- Courses and academic information management.
+- Student community and discussion features.
+- Search functionality.
+- Push notifications for important announcements and events.
+- Improved profile and account settings.
+
+## 🎯 Project Objective
+
+The main objective of CampusConnect is to simplify campus communication by providing students with one convenient mobile platform for university updates, activities, and student-related information.
+
+## 👨‍💻 Developer
+
+**Hisham Khan**
+
+
+
+Computer Science Student
+
+GitHub: [@hashiiii212](https://github.com/hashiiii212)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**CampusConnect — Connecting Students, Building Communities.**
